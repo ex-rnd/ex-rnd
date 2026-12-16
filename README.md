@@ -65,6 +65,7 @@
 ## 🎷 Ongoing Project(s)
 
 - 🛒 **[Elegant Fashions](https://fashion-website-opal.vercel.app/)** - A production‑ready full‑stack app with secure authentication, role‑based access, persistent carts, Stripe checkout/webhooks, admin dashboard, and database‑backed order & inventory management, showcasing complete end‑to‑end e-commerce application engineering.
+- 🛒 **[ForeverFinds Furniture](https://furniture-website-two-navy.vercel.app/)** - A UX UI app mock up of a furniture website design with animations.
 
 ---
 
