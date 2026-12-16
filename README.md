@@ -14,7 +14,7 @@
 
 ## ❄️ Hi, I'm James 👋
 
-> ✨ **Portfolio**: [**Ex-R&D**](https://ex-rnd.soullets.com/)
+> ✨ **Portfolio**: [**Ex-R&D**](https://ex-rnd-portfolio.vercel.app/)
 
 > 📍 **Nairobi ↔ Kenya**
 
