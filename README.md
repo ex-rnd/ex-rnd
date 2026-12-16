@@ -64,14 +64,14 @@
 
 ## 🎷 Ongoing Project(s)
 
-- 🛒 **[Elegant Fashions](https://elegantfashions.soullets.com/)** - A production‑ready full‑stack app with secure authentication, role‑based access, persistent carts, Stripe checkout/webhooks, admin dashboard, and database‑backed order & inventory management, showcasing complete end‑to‑end e-commerce application engineering.
+- 🛒 **[Elegant Fashions](https://fashion-website-opal.vercel.app/)** - A production‑ready full‑stack app with secure authentication, role‑based access, persistent carts, Stripe checkout/webhooks, admin dashboard, and database‑backed order & inventory management, showcasing complete end‑to‑end e-commerce application engineering.
 
 ---
 
 
 ## 🚀 Deployed Live App(s)
 
-- 🛒 **[Elegant Fashions](https://elegantfashions.soullets.com/)** - A production‑ready full‑stack app with secure authentication, role‑based access, persistent carts, Stripe checkout/webhooks, admin dashboard, and database‑backed order & inventory management, showcasing complete end‑to‑end application engineering.
+- 🛒 **[Elegant Fashions](https://fashion-website-opal.vercel.app/)** - A production‑ready full‑stack app with secure authentication, role‑based access, persistent carts, Stripe checkout/webhooks, admin dashboard, and database‑backed order & inventory management, showcasing complete end‑to‑end application engineering.
 - 🌿 **[Field Crop Cast](https://field-crop-cast.soullets.com/)** - A full‑stack Next.js application that helps Kenyan farmers make smarter crop decisions, powered by WeatherAI APIs, Firebase Firestore, Clerk authentication, and M‑Pesa STK Push for subscriptions.
 - ✨ **[Ex-R&D Portfolio](https://awesomeportfolio.soullets.com/)** - A modern Next.js 16 portfolio with a fully-wired contact form that ships messages straight to my inbox — built, debugged, and deployed.
 - ⚡️ **[Fast MCP Server](https://fast-mcp-server.soullets.com/)** - A secure Next.js 16 + Descope reference app that demonstrates full‑lifecycle agent identity with Dynamic Client Registration, scoped M2M JWTs, and a real MCP tool server with audit‑grade authorization.
