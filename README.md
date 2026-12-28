@@ -1,238 +1,181 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/4c21fce2-938e-46da-b724-a9f638d77b57" alt="ex-rnd" width="300" height="300" />
+  <img src="https://github.com/user-attachments/assets/4c21fce2-938e-46da-b724-a9f638d77b57" alt="ex-rnd" width="260" height="260" />
 </p>
 
-## ❄️ Hi, I'm James 👋
+<h1 align="center">James Kilonzo</h1>
 
-> ✨ **Portfolio**: [**Ex-R&D**](https://ex-rnd-portfolio.vercel.app/)
+<p align="center"><b>Data Science &nbsp;◆&nbsp; Data Analytics &nbsp;◆&nbsp; Full-Stack Engineering</b></p>
 
-> 📍 **Nairobi ↔ Kenya**
+<p align="center"><i>I am locked into a pure flow-state — forging AI‑powered dev tools at a pace that borders on unreasonable.</i></p>
 
-> 🧠 **Data Science · Data Analytics · Full-Stack Engineering**
+<p align="center">📍 Nairobi, Kenya &nbsp;·&nbsp; <a href="https://ex-rnd-portfolio.vercel.app/">Portfolio</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/james-kilonzo-0aa2b1197">LinkedIn</a></p>
 
-> I am locked into a pure flow-state — forging AI‑powered dev tools at a pace that borders on unreasonable.
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-6A5ACD?style=flat-square" />
+  <img alt="Machine Learning" src="https://img.shields.io/badge/Machine%20Learning-6A5ACD?style=flat-square" />
+  <img alt="Deep Learning" src="https://img.shields.io/badge/Deep%20Learning-6A5ACD?style=flat-square" />
+  <br/>
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-4B275F?style=flat-square" />
+  <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-4B275F?style=flat-square" />
+  <img alt="Excel" src="https://img.shields.io/badge/Excel-4B275F?style=flat-square" />
+  <br/>
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-7E3ACE?style=flat-square" />
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-7E3ACE?style=flat-square" />
+  <img alt="AI Agents" src="https://img.shields.io/badge/AI%20Agents-7E3ACE?style=flat-square" />
+</p>
 
-**🔬 Data Science**
+<p align="center">◇ ◆ ◇</p>
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/-Machine%20Learning-6A5ACD?style=flat-square)
-![Deep Learning](https://img.shields.io/badge/-Deep%20Learning-4B275F?style=flat-square)
+<h2 align="center">I · Journey</h2>
 
-**📊 Data Analytics**
+<p align="center"><b>🔬 Data Science</b><br/>Martial School of IT · 2025<br/><sub>Machine learning, NLP and deep learning</sub></p>
 
-![SQL](https://img.shields.io/badge/-SQL-025E8C?style=flat-square)
-![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=flat-square)
-![Excel](https://img.shields.io/badge/-Excel-217346?style=flat-square)
+<p align="center"><b>📊 Data Analytics</b><br/>Huawei Technologies · 2023–2024<br/><sub>Overdraft funnels, repayment and performance reporting</sub></p>
 
-**💻 Full-Stack and AI**
+<p align="center"><b>💻 Full-Stack</b><br/>Oaknet (attachment) · 2026<br/><sub>React interfaces, CI/CD and server setup</sub></p>
 
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![AI Agents](https://img.shields.io/badge/-AI%20Agents-6C63FF?style=flat-square)
+<p align="center"><sub><i>Built on a Telecommunications Engineering degree and enterprise network work at Com21, 2024–2026.</i></sub></p>
 
----
+<p align="center">◇ ◆ ◇</p>
 
-## 🧭 Experience
+<h2 align="center">II · Horizon</h2>
 
-| Pillar | Where | What I did |
-|---|---|---|
-| 🔬 Data Science | Martial School of IT, 2025 | Machine learning, NLP and deep learning case studies |
-| 📊 Data Analytics | **Huawei Technologies**, 2023–2024 | SQL, Python and Excel analysis of mobile-money overdraft funnels and repayment; weekly performance reporting; tariff and product design |
-| 💻 Full-Stack | Oaknet (attachment), 2026 | React/Next.js interfaces, CI/CD pipeline and server setup |
-| 🌐 Networks | Com21, 2024–2026 | Enterprise switching, firewalls and VoIP |
+<p align="center"><b>🔬 Data Science</b><br/>Network traffic anomaly detection<br/><sub>Planned</sub></p>
 
-###### 🔴 Note: If a live app is unreachable or behaves oddly, the host server might be down.
+<p align="center"><b>📊 Data Analytics</b><br/>Repayment risk dashboard<br/><sub>Planned</sub></p>
 
----
+<p align="center"><b>💻 Full-Stack</b><br/><a href="https://fashion-website-opal.vercel.app/">Elegant Fashions</a><br/><sub>In progress</sub></p>
 
-## 🎷 Ongoing Projects
+<p align="center">◇ ◆ ◇</p>
 
-| Pillar | Project | Status |
-|---|---|---|
-| 🔬 Data Science | Network traffic anomaly detection and forecasting | Planned |
-| 📊 Data Analytics | Repayment risk dashboard | Planned |
-| 💻 Full-Stack | [Elegant Fashions](https://fashion-website-opal.vercel.app/) | In progress |
+<h2 align="center">III · Work</h2>
 
----
+<p align="center"><sub>Open a pillar to explore. If a live app is unreachable, its host may be down.</sub></p>
 
-## 🚀 Live Apps
+<div align="center">
+<details open>
+<summary><b>🔬 &nbsp;Data Science</b></summary>
 
-### 🔬 Data Science
+<h4>Machine Learning</h4>
+<p><a href="https://github.com/ex-rnd/Loan-Prediction-Dataset"><b>Credit Loan Predictor</b></a><br/><sub>Loan decisions from applicant and credit data</sub></p>
+<p><a href="https://github.com/ex-rnd/Customer-Churn-Dataset"><b>Customer Churn Predictor</b></a><br/><sub>Random Forest churn classification</sub></p>
+<p><a href="https://github.com/ex-rnd/Streamlit-Heart-Disease-Predictor"><b>Heart Disease Predictor</b></a> · <a href="https://app-heart-disease-predictor.streamlit.app/">Live</a><br/><sub>Logistic regression demo, not for medical use</sub></p>
 
-| App | What it does |
-|---|---|
-| [❤️ Heart Disease Predictor](https://app-heart-disease-predictor.streamlit.app/) | Logistic regression risk demo, not for medical use |
+<h4>Deep Learning</h4>
+<p><a href="https://github.com/ex-rnd/Streamlit-Obesity-Detector"><b>Obesity Detector</b></a><br/><sub>Weight categories from health metrics</sub></p>
+<p><a href="https://github.com/ex-rnd/Speech-Emotion-Recognition-Using-Tensorflow"><b>Speech Emotion Classifier</b></a><br/><sub>LSTM recognition of seven emotions</sub></p>
+<p><a href="https://github.com/ex-rnd/Music-Genre-Classification-Using-Tensorflow"><b>Music Genre Classifier</b></a><br/><sub>CNN classification of ten genres</sub></p>
 
-### 📊 Data Analytics
+<h4>Foundations</h4>
+<p><a href="https://github.com/ex-rnd/MNIST_Dataset_Recognition"><b>Handwritten Digits</b></a><br/><sub>Neural network digit recognition</sub></p>
+<p><a href="https://github.com/ex-rnd/House_Price_Prediction"><b>House Price Predictor</b></a><br/><sub>Regression practice on Boston data</sub></p>
+<p><a href="https://github.com/ex-rnd/WeightHeight-Dataset-Analysis"><b>Weight and Height</b></a><br/><sub>Distribution tests and correlation</sub></p>
 
-| App | What it does |
-|---|---|
-| 📭 Coming soon | Repayment risk dashboard |
+</details>
+</div>
 
-### 💻 Full-Stack
+<br/>
 
-| App | What it does |
-|---|---|
-| [🛒 Elegant Fashions](https://fashion-website-opal.vercel.app/) | Authentication, carts, Stripe checkout and admin dashboard |
-| [🌿 Field Crop Cast](https://field-crop-cast.vercel.app/) | Weather-based crop decisions with M-Pesa subscriptions |
-| [⚡️ Fast MCP Server](https://fast-mcp-server.vercel.app/) | Agent identity and a secured MCP tool server |
-| [💨 SureTact Finance](https://suretact-ten.vercel.app/) | M-Pesa STK Push through the Daraja API |
-| [✨ Ex-R&D Portfolio](https://ex-rnd-portfolio.vercel.app/) | Next.js portfolio with a working contact form |
-| [🛋️ ForeverFinds Furniture](https://furniture-website-two-navy.vercel.app/) | Animated UX/UI mock-up |
+<div align="center">
+<details open>
+<summary><b>📊 &nbsp;Data Analytics</b></summary>
 
----
+<h4>Exploration and Insight</h4>
+<p><a href="https://github.com/ex-rnd/Sales-Dataset-Analysis"><b>Sales Analysis</b></a><br/><sub>ETL, features and revenue trends</sub></p>
+<p><a href="https://github.com/ex-rnd/Covid-19-Dataset-Analysis"><b>COVID-19 Analysis</b></a><br/><sub>Data preparation and correlation</sub></p>
+<p><a href="https://github.com/ex-rnd/Netflix-Olympic-Dataset-Analysis"><b>Netflix Analysis</b></a><br/><sub>Data preparation and exploration</sub></p>
 
-## ✴️ Completed Projects
+</details>
+</div>
 
-### 🔬 Data Science
+<br/>
 
-#### Machine Learning
-
-| Project | What it does |
-|---|---|
-| [🤹 Credit Loan Predictor](https://github.com/ex-rnd/Loan-Prediction-Dataset) | Predicts loan decisions from applicant and credit data |
-| [🌪️ Customer Churn Predictor](https://github.com/ex-rnd/Customer-Churn-Dataset) | Random Forest churn classifier |
-| [❤️ Heart Disease Predictor](https://github.com/ex-rnd/Streamlit-Heart-Disease-Predictor) | Logistic regression risk app |
-| [🏡 House Price Predictor](https://github.com/ex-rnd/House_Price_Prediction) | Regression practice on the Boston dataset |
-
-#### Deep Learning
-
-| Project | What it does |
-|---|---|
-| [🕵🏽 Obesity Detector](https://github.com/ex-rnd/Streamlit-Obesity-Detector) | Predicts weight categories from health metrics |
-| [🗣️ Speech Emotion Classifier](https://github.com/ex-rnd/Speech-Emotion-Recognition-Using-Tensorflow) | LSTM classifying seven emotions |
-| [🎼 Music Genre Classifier](https://github.com/ex-rnd/Music-Genre-Classification-Using-Tensorflow) | CNN classifying spectrograms into ten genres |
-| [✍️ Handwritten Digits](https://github.com/ex-rnd/MNIST_Dataset_Recognition) | Neural network digit recognition |
-
-### 📊 Data Analytics
-
-| Project | What it does |
-|---|---|
-| [📈 Sales Analysis](https://github.com/ex-rnd/Sales-Dataset-Analysis) | ETL, feature engineering and revenue trends |
-| [🦠 COVID-19 Analysis](https://github.com/ex-rnd/Covid-19-Dataset-Analysis) | Data preparation and correlation analysis |
-| [🎬 Netflix Analysis](https://github.com/ex-rnd/Netflix-Olympic-Dataset-Analysis) | Data preparation and exploration |
-| [📐 Weight and Height](https://github.com/ex-rnd/WeightHeight-Dataset-Analysis) | Distribution tests and correlation |
-
-### 💻 Full-Stack
-
-#### AI and Agents
-
-| Project | What it does |
-|---|---|
-| [⚡️ Fast MCP Server](https://github.com/ex-rnd/fast-mcp-server) | Next.js and Descope agent authorization |
-| [🤖 LangChain Chatbot](https://github.com/ex-rnd/ai-rag-langchain-nextjs) | Streaming chat on local LLMs through Ollama |
-| [🧠 Multi-Agent AI](https://github.com/ex-rnd/multi-agentic-ai) | Routes messages to specialised agents |
-| [🌠 Spotlit Social](https://github.com/ex-rnd/Spotlit_2.0) | Emotionally aware social network demo |
-
-#### Web and APIs
-
-| Project | What it does |
-|---|---|
-| [💸 DarajaDance](https://github.com/ex-rnd/DarajaDance) | M-Pesa STK Push with Node.js and Express |
-| [🚪 NodeJS API](https://github.com/ex-rnd/NodeJSAPI) | TypeScript Express API with authentication and logging |
-
-#### Mobile
-
-| Project | What it does |
-|---|---|
-| [⏫ Cloudinary Uploader](https://github.com/ex-rnd/Soulful-Drive-Upload-Using-Flutter-Cloudinary) | Flutter media upload and preview |
-| [📝 ToDo Tasks](https://github.com/ex-rnd/Flutter-Todo-App-Bloc-With-Hydrate) | Flutter to-do app using BLoC with saved state |
-| [🍇 Fruits Track](https://github.com/ex-rnd/FastAPI-Flutter-API-Integration-Using-Alembic-MySQL) | Flutter front end with a FastAPI back end |
-| [🥳 InstaX Social](https://github.com/ex-rnd/soulful_android_app) | Photo sharing, profiles and feeds |
-| [🔋 Green Energy](https://github.com/ex-rnd/GreenEnergy) | Kivy energy usage tracker |
-
----
-
-## 🌀 Hobby Projects
-
+<div align="center">
 <details>
-<summary><strong>🪽 Cloud Angel 🐙</strong></summary>
+<summary><b>💻 &nbsp;Full-Stack</b></summary>
+
+<h4>AI and Agents</h4>
+<p><a href="https://github.com/ex-rnd/fast-mcp-server"><b>Fast MCP Server</b></a> · <a href="https://fast-mcp-server.vercel.app/">Live</a><br/><sub>Secure agent identity and MCP tools</sub></p>
+<p><a href="https://github.com/ex-rnd/ai-rag-langchain-nextjs"><b>LangChain Chatbot</b></a><br/><sub>Streaming chat on local LLMs</sub></p>
+<p><a href="https://github.com/ex-rnd/multi-agentic-ai"><b>Multi-Agent AI</b></a><br/><sub>Routing across specialised agents</sub></p>
+
+<h4>Web and Design</h4>
+<p><a href="https://fashion-website-opal.vercel.app/"><b>Elegant Fashions</b></a><br/><sub>E-commerce with Stripe and admin tools</sub></p>
+<p><a href="https://field-crop-cast.vercel.app/"><b>Field Crop Cast</b></a><br/><sub>Weather-based decisions for farmers</sub></p>
+<p><a href="https://furniture-website-two-navy.vercel.app/"><b>ForeverFinds Furniture</b></a><br/><sub>Animated interface mock-up</sub></p>
+
+<h4>Payments and APIs</h4>
+<p><a href="https://suretact-ten.vercel.app/"><b>SureTact Finance</b></a><br/><sub>M-Pesa payments through Daraja</sub></p>
+<p><a href="https://github.com/ex-rnd/DarajaDance"><b>DarajaDance</b></a><br/><sub>STK Push with Node.js and Express</sub></p>
+<p><a href="https://github.com/ex-rnd/NodeJSAPI"><b>NodeJS API</b></a><br/><sub>TypeScript API with authentication</sub></p>
+
+<h4>Mobile</h4>
+<p><a href="https://github.com/ex-rnd/Soulful-Drive-Upload-Using-Flutter-Cloudinary"><b>Cloudinary Uploader</b></a><br/><sub>Flutter media upload and preview</sub></p>
+<p><a href="https://github.com/ex-rnd/Flutter-Todo-App-Bloc-With-Hydrate"><b>ToDo Tasks</b></a><br/><sub>Flutter BLoC with saved state</sub></p>
+<p><a href="https://github.com/ex-rnd/FastAPI-Flutter-API-Integration-Using-Alembic-MySQL"><b>Fruits Track</b></a><br/><sub>Flutter with a FastAPI back end</sub></p>
+
+<h4>Social and Impact</h4>
+<p><a href="https://github.com/ex-rnd/Spotlit_2.0"><b>Spotlit Social</b></a><br/><sub>Emotionally aware social network</sub></p>
+<p><a href="https://github.com/ex-rnd/soulful_android_app"><b>InstaX Social</b></a><br/><sub>Photo sharing, profiles and feeds</sub></p>
+<p><a href="https://github.com/ex-rnd/GreenEnergy"><b>Green Energy</b></a><br/><sub>Energy usage tracking</sub></p>
+
+</details>
+</div>
+
+<p align="center">◇ ◆ ◇</p>
+
+<h2 align="center">IV · Playground</h2>
+
+<div align="center">
+<details>
+<summary><b>🪽 &nbsp;Cloud Angel</b></summary>
+<p><sub>Coming soon</sub></p>
 </details>
 
 <details>
-<summary><strong>🛡️ Soullets (Spixah) 📜</strong></summary>
-
-<p align="center"><strong>Frontend</strong></p>
-<div align="center">
+<summary><b>🛡️ &nbsp;Soullets (Spixah)</b></summary>
+<p><b>Frontend</b></p>
 <video src="https://github.com/user-attachments/assets/cab6d78b-5201-4315-b800-72bf583e17fd" width="500" controls></video>
-</div>
-
-<p align="center"><strong>Backend</strong></p>
-<div align="center">
+<p><b>Backend</b></p>
 <video src="https://github.com/user-attachments/assets/7bf7e051-0666-4cd9-91e3-46417f2c49e8" width="500" controls></video>
-</div>
 </details>
 
 <details>
-<summary><strong>🦋 Trust Terms 🦋</strong></summary>
+<summary><b>🦋 &nbsp;Trust Terms</b></summary>
+<p><sub>Coming soon</sub></p>
 </details>
-
----
-
-## 🔵 Connect with Me
-
-<p align="center">
-<a href="https://linkedin.com/in/james-kilonzo-0aa2b1197"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
-</p>
-
----
-
-## 🛠️ My Favorite Tools
-
-### 🔬 Data Science
-
-<p>
-<img alt="Python" src="https://img.shields.io/badge/Python-14354C.svg?logo=python&logoColor=white">
-<img alt="scikit-learn" src="https://img.shields.io/badge/Scikit--learn-20232a.svg?logo=scikitlearn&logoColor=white">
-<img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00.svg?logo=tensorflow&logoColor=white">
-<img alt="Keras" src="https://img.shields.io/badge/Keras-D00000.svg?logo=keras&logoColor=white">
-<img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-E8E8E8.svg?logo=pytorch&logoColor=black">
-<img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626.svg?logo=jupyter&logoColor=white">
-</p>
-
-### 📊 Data Analytics
-
-<p>
-<img alt="SQL" src="https://img.shields.io/badge/SQL-025E8C.svg">
-<img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458.svg?logo=pandas&logoColor=white">
-<img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243.svg?logo=numpy&logoColor=white">
-<img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-F2C811.svg">
-<img alt="Excel" src="https://img.shields.io/badge/Excel-217346.svg">
-<img alt="Oracle" src="https://img.shields.io/badge/Oracle-F00000.svg">
-</p>
-
-### 💻 Full-Stack
-
-<p>
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6.svg?logo=typescript&logoColor=white">
-<img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000.svg?logo=next.js&logoColor=white">
-<img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933.svg?logo=node.js&logoColor=white">
-<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688.svg?logo=fastapi&logoColor=white">
-<img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B.svg?logo=flutter&logoColor=white">
-<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-316192.svg?logo=postgresql&logoColor=white">
-<img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED.svg?logo=docker&logoColor=white">
-</p>
-
----
-
-## 🔥 GitHub Stats
-
-<p align="center">
-<img width="47%" src="https://github-readme-stats-ruby-seven.vercel.app/api?username=ex-rnd&theme=outrun&show_icons=true" alt="GitHub stats" />
-</p>
-
-<h3 align="center">If you can dream it, you can do it 🔥</h3>
-
----
-
-## 📖 Guestbook
-
-<p>Leave a cool message or just say you passed by <a href="https://github.com/ex-rnd/ex-rnd/issues/new?template=guestbook-entry.md">here</a>!</p>
-
-<div align="center">
-<a href="https://git.io/typing-svg"><img alt="Thanks for your visit" src="https://readme-typing-svg.herokuapp.com?font=Roboto+Slab&color=%237E3ACE&size=24&center=true&vCenter=true&width=300&lines=Thanks+for+your+visit!"></a>
 </div>
 
-<p align="right"><a href="#top"><img src="https://img.shields.io/static/v1?label&message=back+to+top&color=7E3ACE&style=flat" alt="Back to top" /></a></p>
+<p align="center">◇ ◆ ◇</p>
 
-<div align="center"><img alt="" width="100%" src="https://github.com/thenomaniqbal/thenomaniqbal/blob/master/icon/footer.png"></div>
+<h2 align="center">V · Toolkit</h2>
+
+<p align="center"><b>🔬 Data Science</b><br/>Python &nbsp;·&nbsp; scikit-learn &nbsp;·&nbsp; TensorFlow &nbsp;·&nbsp; Keras &nbsp;·&nbsp; PyTorch &nbsp;·&nbsp; Jupyter</p>
+
+<p align="center"><b>📊 Data Analytics</b><br/>SQL &nbsp;·&nbsp; Pandas &nbsp;·&nbsp; NumPy &nbsp;·&nbsp; Power BI &nbsp;·&nbsp; Excel &nbsp;·&nbsp; Oracle</p>
+
+<p align="center"><b>💻 Full-Stack</b><br/>TypeScript &nbsp;·&nbsp; Next.js &nbsp;·&nbsp; Node.js &nbsp;·&nbsp; FastAPI &nbsp;·&nbsp; Flutter &nbsp;·&nbsp; Docker</p>
+
+<p align="center">◇ ◆ ◇</p>
+
+<h2 align="center">VI · Pulse</h2>
+
+<p align="center">
+  <img width="420" src="https://github-readme-stats-ruby-seven.vercel.app/api?username=ex-rnd&theme=outrun&show_icons=true" alt="GitHub stats" />
+</p>
+
+<p align="center"><i>If you can dream it, you can do it 🔥</i></p>
+
+<p align="center">◇ ◆ ◇</p>
+
+<h2 align="center">VII · Guestbook</h2>
+
+<p align="center">Leave a message, or just say you passed by <a href="https://github.com/ex-rnd/ex-rnd/issues/new?template=guestbook-entry.md">here</a>.</p>
+
+<p align="center">
+  <img alt="Thanks for your visit" src="https://readme-typing-svg.herokuapp.com?font=Roboto+Slab&color=%237E3ACE&size=24&center=true&vCenter=true&width=300&lines=Thanks+for+your+visit!" />
+</p>
+
+<p align="right"><a href="#top">↑ Back to top</a></p>
+
+<img alt="" width="100%" src="https://github.com/thenomaniqbal/thenomaniqbal/blob/master/icon/footer.png" />
